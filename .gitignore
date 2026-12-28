@@ -1,0 +1,6 @@
+.theos/
+packages/
+dist/
+build.log
+*.o
+*.d
